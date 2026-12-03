@@ -10,7 +10,7 @@ A curated list of Telco AI ecosystem projects and resources.
   * [Papers](#papers)
   * [Research Projects](#research-projects)
   * [Blogs and Websites](#blogs-and-websites)
-- [Open Source Projects](#open-source-projects)
+- [Open Source and Commercial Projects](#open-source-and-commercial-projects)
   * [Telecom-Specific LLMs](#telecom-specific-llms)
   * [RAG and Knowledge Systems](#rag-and-knowledge-systems)
   * [O-RAN AI/ML Projects](#o-ran-aiml-projects)
@@ -91,12 +91,15 @@ A curated list of Telco AI ecosystem projects and resources.
   - [Khalifa University 6G Research Center](https://www.ku.ac.ae/6g-research-center) - TelecomGPT and Open-Telco Knowledge Graph development
   - [Hexa-X](https://hexa-x.eu/) - European 6G flagship project with AI-native network research
   - [6G Flagship](https://www.6gflagship.com/) - 6G research program including AI/ML-native networking
+  - [Colosseum](https://colosseum.net) - Large-scale wireless network emulator for AI/ML and O-RAN experiments
+  - [POWDER](https://powderwireless.net) - Open, at-scale 5G/O-RAN and edge testbed for research experiments
+  - [6G-SANDBOX](https://6g-sandbox.eu) - European 6G experimentation infrastructure with AI-native network trials
 
 ### Blogs and Websites
 
   - [GSMA AI Solutions](https://www.gsma.com/solutions-and-impact/technologies/artificial-intelligence/) - GSMA AI initiatives and resources
   - [IEEE ComSoc Technology Blog - Open Source Telecom](https://techblog.comsoc.org/category/open-source-telecom-software/) - News on open source telecom and AI
-  - [TMForum AI in Telecommunications] (https://inform.tmforum.org/topics/artificial-intelligence-ai) Artificial Intelligence (AI) and Autonomous Networks
+  - [TMForum AI in Telecommunications](https://inform.tmforum.org/topics/artificial-intelligence-ai) - Artificial Intelligence (AI) and Autonomous Networks
   - [Ericsson AI in Networks](https://www.ericsson.com/en/ai/ai-in-networks) - Ericsson's AI/ML network solutions
   - [Nokia Bell Labs AI Research](https://www.nokia.com/bell-labs/research/air-lab/) - Nokia AI research and innovation
   - [Hugging Face Open-Telco LLM Blog](https://huggingface.co/blog/otellm/gsma-benchmarks) - GSMA Open-Telco LLM benchmarks updates
@@ -120,6 +123,8 @@ A curated list of Telco AI ecosystem projects and resources.
 
   - [O-RAN SC AI/ML Framework](https://docs.o-ran-sc.org/en/latest/projects.html) - Stand-alone AI/ML workflow modules for O-RAN
   - [NIST O-RAN Testbed Automation](https://github.com/usnistgov/O-RAN-Testbed-Automation) - Automation tool for 5G O-RAN testbed deployment with xApps
+  - [OpenRAN Gym](https://openrangym.com) - Open toolbox for O-RAN data collection and reinforcement learning experiments
+  - [Open AI Cellular](https://openaicellular.org) - Open framework for AI-driven cellular RAN control and experimentation
   - [ONOS RIC Python Apps](https://github.com/onosproject/onos-ric-python-apps) - Python xApps for ONOS RIC including PCI and MLB
   - [FlexRIC](https://github.com/openaicellular/flexric) - Open-source near-RT RIC and xApp SDK for O-RAN experiments
   - [sdran-in-a-box](https://github.com/onosproject/sdran-in-a-box) - Reference deployment tooling for ONOS SD-RAN experimentation
@@ -164,6 +169,8 @@ A curated list of Telco AI ecosystem projects and resources.
   - [Ray](https://www.ray.io/) - Unified framework for scaling AI workloads
   - [Sionna](https://github.com/NVlabs/sionna) - Open-source library for learning-based communication system research
   - [ns3-ai](https://github.com/hust-diangroup/ns3-ai) - Integration layer to connect ns-3 simulations with AI/RL training loops
+  - [Flower](https://flower.ai) - Federated learning framework for privacy-preserving AI across operators and sites
+  - [NVIDIA FLARE](https://github.com/NVIDIA/NVFlare) - Federated learning platform for cross-silo collaboration in telecom
 
 ## AIOps and Network Automation
 
@@ -181,6 +188,10 @@ A curated list of Telco AI ecosystem projects and resources.
   - [O-RAN SC Non-RT RIC](https://docs.o-ran-sc.org/en/latest/projects.html) - Non-real-time RAN Intelligent Controller with AI/ML
   - [Agentic AI Foundation](https://aaif.io/) - Advance the adoption of leading open source AI projects
   - [Nephio](https://nephio.org/) - Kubernetes-based open-source telco automation project for intent-driven network operations
+  - [HolmesGPT](https://github.com/robusta-dev/holmesgpt) - LLM agent for investigating alerts and finding root causes across cloud-native stacks
+  - [Keep](https://github.com/keephq/keep) - Open-source AIOps platform for alert ingestion, correlation, and AI-assisted triage
+  - [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) - LLM-powered diagnosis of Kubernetes cluster issues
+  - [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic AI workflow for recommending RAN cell-site configuration parameters
 
 ## Products and Platforms
 
