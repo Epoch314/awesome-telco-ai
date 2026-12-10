@@ -1,6 +1,6 @@
 # Awesome Telco AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of models, benchmarks, datasets, tools and standards for applying AI to telecommunication networks, from the radio to the core to operations.
+> A curated list of models, benchmarks, datasets, tools and standards for applying AI to telecommunication networks, from the radio to the core to operations, and from 5G factories to 6G.
 
 This list focuses on resources that are **specific to telecom**. For general ML and LLM tooling, see the related lists at the end.
 
@@ -17,6 +17,8 @@ This list focuses on resources that are **specific to telecom**. For general ML 
 - [RAN, O-RAN and AI-RAN](#ran-o-ran-and-ai-ran)
   - [RAN Intelligent Controllers and xApps](#ran-intelligent-controllers-and-xapps)
   - [Open RAN and Core Stacks](#open-ran-and-core-stacks)
+- [6G](#6g)
+- [Industrial and Private 5G](#industrial-and-private-5g)
 - [Simulation and ML Tooling](#simulation-and-ml-tooling)
 - [Agents, RAG and MCP](#agents-rag-and-mcp)
 - [AIOps and Network Automation](#aiops-and-network-automation)
@@ -113,6 +115,30 @@ New to the field? Start with these, all listed in their sections below:
 - [OCUDU](https://gitlab.com/ocudu) - Linux Foundation open-source CU/DU, successor of the srsRAN Project.
 - [Open5GS](https://github.com/open5gs/open5gs) - Popular open-source 5G core, common in AI/ML testbeds.
 - [OpenAirInterface 5G](https://gitlab.eurecom.fr/oai/openairinterface5g) - Open 5G RAN and core stack used by most AI-RAN testbeds.
+
+## 6G
+
+- [3GPP Release 20](https://www.3gpp.org/specifications-technologies/releases/release-20) - Early 6G study items (radio, architecture, AI/ML), ahead of normative work in Rel-21.
+- [CENTRIC](https://centric-sns.eu/) - EU SNS project designing an AI-native air interface for 6G, with open datasets and code.
+- [ISAC Survey: Dual-functional Wireless Networks for 6G](https://arxiv.org/abs/2108.07165) - Widely cited integrated sensing and communications survey.
+- [ITU-R M.2160](https://www.itu.int/rec/R-REC-M.2160) - IMT-2030 framework defining 6G usage scenarios, including AI and sensing.
+- [Large AI Model-Based Semantic Communications](https://arxiv.org/abs/2307.03492) - Using large AI models for knowledge-based semantic communication.
+- [Large Multi-Modal Models for AI-Native Wireless](https://arxiv.org/abs/2402.01748) - Vision paper on multimodal foundation models for AI-native 6G.
+- [Next G Alliance](https://www.nextgalliance.org/) - North American initiative publishing 6G roadmaps and reports.
+- [NVIDIA Aerial Omniverse Digital Twin](https://github.com/NVIDIA/aerial-omniverse-digital-twin) - Ray-traced RAN digital twin for simulating and training AI-native 6G systems.
+- [SNS JU](https://smart-networks.europa.eu/) - EU Smart Networks and Services Joint Undertaking funding 6G research and trials.
+
+## Industrial and Private 5G
+
+- [3GPP TS 22.104](https://www.3gpp.org/dynareport/22104.htm) - Service requirements for cyber-physical control in vertical domains (URLLC, TSN, NPN).
+- [5G Campus Network QoS Dataset](https://zenodo.org/records/13754300) - Delay and throughput traces from open-source gNB campus testbeds.
+- [5G Campus Networks Measurement Traces](https://ieee-dataport.org/open-access/5g-campus-networks-measurement-traces) - PCAP traces from a 5G SA and NSA campus network study.
+- [5G-ACIA](https://5g-acia.org/) - 5G Alliance for Connected Industries and Automation.
+- [Aether](https://aetherproject.org/) - Open-source private 5G connected-edge platform built on SD-Core.
+- [EdgeX Foundry](https://github.com/edgexfoundry/edgex-go) - LF Edge platform for collecting industrial device data at the edge.
+- [ETSI MEC](https://www.etsi.org/technologies/multi-access-edge-computing) - Multi-access Edge Computing standards for hosting AI at the network edge.
+- [free5GC](https://github.com/free5gc/free5gc) - Open-source 5G core in Go, widely used for private 5G testbeds.
+- [ML Intrusion Detection for OPC UA over Private 5G](https://arxiv.org/abs/2603.23416) - Experimental study on an industrial private 5G testbed.
 
 ## Simulation and ML Tooling
 
