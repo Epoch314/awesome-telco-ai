@@ -1,219 +1,231 @@
-# Awesome Telco AI
+# Awesome Telco AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of Telco AI ecosystem projects and resources.
+> A curated list of models, benchmarks, datasets, tools and standards for applying AI to telecommunication networks, from the radio to the core to operations.
 
-- [Awesome Squared](#awesome-squared)
-- [Resources](#resources)
-  * [Books](#books)
-  * [Courses](#courses)
-  * [Hands-on Trainings](#hands-on-trainings)
-  * [Papers](#papers)
-  * [Research Projects](#research-projects)
-  * [Blogs and Websites](#blogs-and-websites)
-- [Open Source and Commercial Projects](#open-source-and-commercial-projects)
-  * [Telecom-Specific LLMs](#telecom-specific-llms)
-  * [RAG and Knowledge Systems](#rag-and-knowledge-systems)
-  * [O-RAN AI/ML Projects](#o-ran-aiml-projects)
-  * [Conversational AI Frameworks](#conversational-ai-frameworks)
-- [Datasets and Benchmarks](#datasets-and-benchmarks)
-  * [GSMA Open-Telco LLM Benchmarks](#gsma-open-telco-llm-benchmarks)
-  * [Training Datasets](#training-datasets)
-- [AI Tools and Frameworks](#ai-tools-and-frameworks)
+This list focuses on resources that are **specific to telecom**. For general ML and LLM tooling, see the related lists at the end.
+
+## Contents
+
+- [Start Here](#start-here)
+- [Telecom Foundation Models](#telecom-foundation-models)
+- [Benchmarks and Leaderboards](#benchmarks-and-leaderboards)
+- [Datasets](#datasets)
+  - [Standards and Telecom Text Corpora](#standards-and-telecom-text-corpora)
+  - [Radio and Channel Data](#radio-and-channel-data)
+  - [Mobile Traffic and Network KPIs](#mobile-traffic-and-network-kpis)
+  - [Network Security](#network-security)
+- [RAN, O-RAN and AI-RAN](#ran-o-ran-and-ai-ran)
+  - [RAN Intelligent Controllers and xApps](#ran-intelligent-controllers-and-xapps)
+  - [Open RAN and Core Stacks](#open-ran-and-core-stacks)
+- [Simulation and ML Tooling](#simulation-and-ml-tooling)
+- [Agents, RAG and MCP](#agents-rag-and-mcp)
 - [AIOps and Network Automation](#aiops-and-network-automation)
-  * [Vendor Solutions](#vendor-solutions)
-  * [Open Source Solutions](#open-source-solutions)
-- [Products and Platforms](#products-and-platforms)
-- [Industry Initiatives](#industry-initiatives)
+- [Testbeds and Research Programs](#testbeds-and-research-programs)
+- [Standards and Industry Bodies](#standards-and-industry-bodies)
+- [Learning](#learning)
+  - [Surveys and Papers](#surveys-and-papers)
+  - [Books](#books)
+  - [Courses and Trainings](#courses-and-trainings)
+  - [Communities, Venues and Challenges](#communities-venues-and-challenges)
+- [Commercial Platforms](#commercial-platforms)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+## Start Here
 
+New to the field? Start with these, all listed in their sections below:
 
-## Awesome Squared
+**Read** the *Large Language Models for Telecom* overview paper. **Compare** models on the GSMA Open Telecom LLM Leaderboard. **Evaluate** with TeleQnA. **Build** a 3GPP assistant with Telco-RAG. **Experiment** with the radio in Sionna and with O-RAN control in OpenRAN Gym.
 
-  - [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM) - A curated list of Large Language Model resources
-  - [Awesome NLP](https://github.com/keon/awesome-nlp) - A curated list of Natural Language Processing resources
-  - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) - A curated list of ML frameworks, libraries and software
-  - [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning) - A curated list of deep learning tutorials, projects and communities
-  - [Awesome 5G](https://github.com/calee0219/awesome-5g) - Awesome lists about 5G projects
-  - [Awesome Telco](https://github.com/ravens/awesome-telco) - A curated list of telco resources and projects
-  - [Awesome Telco Cloud](https://github.com/LesFacilitateurs/awesome-telco-cloud) - A curated list of Telco Cloud ecosystem projects and resources
-  - [Awesome Production Machine Learning](https://github.com/EthicalML/awesome-production-machine-learning) - A curated list of MLOps tools and frameworks
+## Telecom Foundation Models
 
-## Resources
+- [AT&T OTel](https://huggingface.co/att) - Family of open-weight telecom LLMs, embedding and reranker models.
+- [LWM (Large Wireless Model)](https://huggingface.co/wi-lab/lwm) - Foundation model for wireless channels, pretrained on DeepMIMO data.
+- [netFound](https://github.com/SNL-UCSB/netFound) - Foundation model for network traffic (UCSB).
+- [NetLLM](https://github.com/duowuyms/NetLLM) - Adapting LLMs to networking tasks (SIGCOMM 2024).
+- [ORANSight-2.0](https://arxiv.org/abs/2503.05200) - Family of foundational LLMs specialized for O-RAN.
+- [Tele-LLMs](https://github.com/Ali-maatouk/Tele-LLMs) - Open-source 1B-8B LLMs specialized for telecommunications (Yale).
+- [TelecomGPT](https://arxiv.org/abs/2407.09424) - Framework to build telecom-specific LLMs (Khalifa University).
 
-### Books
+## Benchmarks and Leaderboards
 
-  - [Artificial Intelligence in Wireless Communications](https://www.wiley.com/en-us/Artificial+Intelligence+in+Wireless+Communications-p-9781119695028) - AI/ML techniques for wireless network optimization
-  - [Machine Learning for Future Wireless Communications](https://www.wiley.com/en-us/Machine+Learning+for+Future+Wireless+Communications-p-9781119562252) - ML applications in next-generation wireless systems
-  - [Deep Learning for Wireless Communications](https://www.cambridge.org/core/books/deep-learning-for-wireless-communications/5B0E7D6C8F4B6B8C9A1D2E3F4G5H6I7J) - Deep learning methods for communication systems
-  - [AI and Machine Learning for Network and Security Management](https://www.wiley.com/en-us/AI+and+Machine+Learning+for+Network+and+Security+Management-p-9781119837404) - AI for network operations and security
-  - [5G System Design: Architectural and Functional Considerations](https://www.wiley.com/en-us/5G+System+Design%3A+Architectural+and+Functional+Considerations+and+Long+Term+Research-p-9781119425120) - Includes AI/ML integration in 5G
-  - [Machine Learning and Wireless Communications](https://www.cambridge.org/core/books/machine-learning-and-wireless-communications/7B9232F97E99598A26368EAE323A9AF9) - Machine learning foundations and applications for wireless systems
-  - [Machine Learning and Cognitive Computing for Mobile Communications and Wireless Networks](https://www.oreilly.com/library/view/machine-learning-and/9781119640363/) - ML and cognitive computing methods for mobile communications
-  - [Applications of Machine Learning in Wireless Communications](https://shop.theiet.org/applications-of-machine-learning-in-wireless-communications) - Practical ML approaches and use cases for wireless communications
+- [GSMA Open Telecom LLM Leaderboard](https://huggingface.co/spaces/otellm/open-telecom-llm-leaderboard) - Industry ranking of LLMs on telecom benchmarks.
+- [MM-Telco](https://arxiv.org/abs/2511.13131) - Multimodal benchmarks and models for telecom applications.
+- [NetConfEval](https://github.com/NetConfEval/NetConfEval) - Benchmark for LLM-driven network configuration (CoNEXT 2024).
+- [ORAN-Bench-13K](https://github.com/prnshv/ORAN-Bench-13K) - 13,952 multiple-choice questions from 116 O-RAN specifications.
+- [TeleCom-Bench](https://arxiv.org/abs/2605.18025) - Measures how far LLMs are from industrial telecom applications.
+- [TeleLogs](https://huggingface.co/datasets/netop/TeleLogs) - Root-cause analysis and troubleshooting on 5G data (GSMA benchmark).
+- [TeleMath](https://huggingface.co/datasets/netop/TeleMath) - Quantitative telecom engineering reasoning (GSMA benchmark).
+- [TeleQnA](https://github.com/netop-team/TeleQnA) - 10,000 questions assessing LLM telecom knowledge (GSMA benchmark).
+- [TeleYAML](https://huggingface.co/datasets/NetoAISolutions/NetBench) - Intent-to-configuration evaluation (GSMA benchmark).
 
-### Courses
+## Datasets
 
-  - [AI For Everyone](https://www.coursera.org/learn/ai-for-everyone) - Andrew Ng's foundational AI course
-  - [Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction) - Stanford/DeepLearning.AI ML fundamentals
-  - [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) - DeepLearning.AI deep learning course
-  - [Network Transformation](https://www.coursera.org/learn/network-transformation-101) - Network evolution and AI integration
-  - [Intel Telco Cloud Technologies](https://www.coursera.org/learn/intel-telco-cloud-technologies) - Telco cloud and AI foundations
+### Standards and Telecom Text Corpora
 
-### Hands-on Trainings
+- [3GPP 5G APIs](https://forge.3gpp.org/rep/all/5G_APIs) - OpenAPI specification files for the 3GPP 5G core.
+- [ETSI NFV API Tests](https://forge.etsi.org/rep/nfv/api-tests) - NFV API conformance test specifications.
+- [GSMA 3GPP Knowledge Graph](https://huggingface.co/datasets/otellm/3gpp_knowledgeGraph) - Knowledge graph built from 3GPP specifications.
+- [SPEC5G](https://github.com/SysNetS/SPEC5G) - 5G protocol specification dataset for NLP tasks.
+- [Tele-Data](https://huggingface.co/datasets/AliMaatouk/Tele-Data) - Telecom corpus from arXiv, 3GPP, Wikipedia and Common Crawl.
+- [TSpec-LLM](https://huggingface.co/datasets/rasoul-nikbakht/TSpec-LLM) - All 3GPP documents from Release 8 to 19, prepared for LLMs.
 
-  - [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course) - Practical NLP with transformers
-  - [Google Cloud AI Training](https://cloud.google.com/training/machinelearning-ai) - Google Cloud AI/ML training paths
-  - [AWS Machine Learning Training](https://aws.amazon.com/training/learn-about/machine-learning/) - AWS ML certification paths
-  - [LabLabee Telco GenAI Introduction](https://www.lablabee.com/catalog-items/introduction-to-telco-generative-artificial-intelligence) - Introduction to Telco Generative Artificial Intelligence
+### Radio and Channel Data
 
-### Papers
+- [DeepMIMO](https://deepmimo.net/) - Ray-traced channel datasets for mmWave and massive MIMO learning.
+- [DeepSense 6G](https://www.deepsense6g.net/) - Real-world multi-modal dataset (mmWave, camera, LiDAR, radar, GPS).
+- [DeepSig RadioML](https://www.deepsig.ai/datasets/) - RF datasets for modulation classification.
+- [OpenCelliD](https://opencellid.org/) - Open global database of cell tower locations.
 
-  - [TelecomGPT: A Framework to Build Telecom-Specific Large Language Models](https://arxiv.org/abs/2407.09424) - First dedicated telecom LLM framework
-  - [TeleQnA: A Benchmark Dataset to Assess Large Language Models Telecommunications Knowledge](https://arxiv.org/abs/2310.15051) - 10,000 MCQ benchmark for telecom LLMs
-  - [Enhancing Communication Networks with Artificial Intelligence](https://www.mdpi.com/2673-8732/5/1/1) - AI applications in network optimization
-  - [Artificial Intelligence for 5G and 6G Networks: Taxonomy-Based Survey](https://www.mdpi.com/2227-7080/13/12/559) - Comprehensive survey of AI in mobile networks
-  - [Solving AI Foundational Model Latency with Telco Infrastructure](https://arxiv.org/abs/2504.03708) - Architectural patterns for Telco-based AI deployment
-  - [The Impact of Artificial Intelligence on Network Optimization in Telecommunications](https://www.researchgate.net/publication/384664972) - AI-driven network optimization
-  - [RAN Intelligent Controller (RIC): From Open-Source Implementation to Real-World Validation](https://www.sciencedirect.com/science/article/pii/S2405959524000067) - O-RAN RIC AI/ML validation
-  - [Artificial Intelligence in Telecommunications (WEF White Paper 2025)](https://reports.weforum.org/docs/WEF_Artificial_Intelligence_in_Telecommunications_2025.pdf) - Industry analysis on AI in telecoms
-  - [An Introduction to Deep Learning for the Physical Layer](https://arxiv.org/abs/1702.00832) - Foundational deep learning methods for wireless communications
-  - [DeepMIMO: A Generic Deep Learning Dataset for Millimeter Wave and Massive MIMO Applications](https://arxiv.org/abs/1902.06435) - Standardized dataset for learning-based mmWave/MIMO research
-  - [Sionna: An Open-Source Library for Next-Generation Physical Layer Research](https://arxiv.org/abs/2203.11854) - Open-source simulation library for end-to-end learning-based PHY
-  - [Deep Reinforcement Learning for Radio Resource Allocation and Management in Next Generation Heterogeneous Wireless Networks: A Survey](https://arxiv.org/abs/2106.00574) - Survey of DRL techniques for radio resource management
-  - [Network Digital Twin for 6G and Beyond: An End-to-End View Across Multi-Domain Network Ecosystems](https://arxiv.org/abs/2506.01609) - Digital twins for multi-domain 6G network optimization and operations
+### Mobile Traffic and Network KPIs
 
-### Research Projects
+- [5G Production Traces](https://github.com/uccmisl/5Gdataset) - Throughput and channel traces from a commercial 5G network.
+- [Colosseum O-RAN Dataset](https://github.com/wineslab/colosseum-oran-commag-dataset) - RAN KPI traces for training xApps.
+- [NetMob 2023](https://netmob2023challenge.networks.imdea.org/) - City-scale traffic of 68 mobile services across 20 French cities.
+- [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) - Common benchmark for churn modeling.
+- [Telecom Italia Big Data Challenge](https://dataverse.harvard.edu/dataverse/bigdatachallenge) - Milan and Trentino mobile activity data for traffic forecasting.
 
-  - [GSMA Open-Telco LLM Benchmarks](https://www.gsma.com/solutions-and-impact/technologies/artificial-intelligence/open-telco-llm-benchmarks/) - Industry-first LLM evaluation framework for telecom
-  - [O-RAN AI/ML Framework](https://docs.o-ran-sc.org/en/latest/projects.html) - AI/ML workflow modules for O-RAN
-  - [ETSI ENI (Experiential Networked Intelligence)](https://www.etsi.org/technologies/experiential-networked-intelligence) - AI-based network management standards
-  - [Khalifa University 6G Research Center](https://www.ku.ac.ae/6g-research-center) - TelecomGPT and Open-Telco Knowledge Graph development
-  - [Hexa-X](https://hexa-x.eu/) - European 6G flagship project with AI-native network research
-  - [6G Flagship](https://www.6gflagship.com/) - 6G research program including AI/ML-native networking
-  - [Colosseum](https://colosseum.net) - Large-scale wireless network emulator for AI/ML and O-RAN experiments
-  - [POWDER](https://powderwireless.net) - Open, at-scale 5G/O-RAN and edge testbed for research experiments
-  - [6G-SANDBOX](https://6g-sandbox.eu) - European 6G experimentation infrastructure with AI-native network trials
+### Network Security
 
-### Blogs and Websites
+- [5G-NIDD](https://ieee-dataport.org/documents/5g-nidd-comprehensive-network-intrusion-detection-dataset-generated-over-5g-wireless) - Intrusion detection dataset captured on a real 5G network.
+- [CAIDA Datasets](https://www.caida.org/catalog/datasets/overview/) - Internet topology, traffic and outage data.
+- [CIC Datasets](https://www.unb.ca/cic/datasets/) - Intrusion detection benchmarks (CIC-IDS2017, CIC-DDoS2019, 5G sets).
+- [MAWI Traffic Archive](https://mawi.wide.ad.jp/mawi/) - Long-running backbone packet traces for anomaly detection.
+- [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) - Standard network intrusion detection dataset.
 
-  - [GSMA AI Solutions](https://www.gsma.com/solutions-and-impact/technologies/artificial-intelligence/) - GSMA AI initiatives and resources
-  - [IEEE ComSoc Technology Blog - Open Source Telecom](https://techblog.comsoc.org/category/open-source-telecom-software/) - News on open source telecom and AI
-  - [TMForum AI in Telecommunications](https://inform.tmforum.org/topics/artificial-intelligence-ai) - Artificial Intelligence (AI) and Autonomous Networks
-  - [Ericsson AI in Networks](https://www.ericsson.com/en/ai/ai-in-networks) - Ericsson's AI/ML network solutions
-  - [Nokia Bell Labs AI Research](https://www.nokia.com/bell-labs/research/air-lab/) - Nokia AI research and innovation
-  - [Hugging Face Open-Telco LLM Blog](https://huggingface.co/blog/otellm/gsma-benchmarks) - GSMA Open-Telco LLM benchmarks updates
+## RAN, O-RAN and AI-RAN
 
-## Open Source and Commercial Projects
+### RAN Intelligent Controllers and xApps
 
-### Telecom-Specific LLMs
+- [dApp Library](https://github.com/wineslab/dApp-library) - Real-time dApps running alongside the RAN (Northeastern).
+- [EdgeRIC](https://github.com/ucsdwcsng/EdgeRIC-A-real-time-RIC) - Real-time RIC for sub-millisecond AI control of the MAC layer.
+- [FlexRIC](https://gitlab.eurecom.fr/mosaic5g/flexric) - Flexible near-RT RIC and xApp SDK (Mosaic5G/OAI).
+- [O-RAN SC xApp Python Framework](https://github.com/o-ran-sc/ric-plt-xapp-frame-py) - Official framework for writing Python xApps.
+- [ONOS RIC Python Apps](https://github.com/onosproject/onos-ric-python-apps) - Python xApps for ONOS RIC, including PCI and MLB.
+- [Open AI Cellular](https://www.openaicellular.org/) - Open framework for AI-driven cellular RAN control.
+- [OpenRAN Gym](https://openrangym.com) - Toolbox for O-RAN data collection and reinforcement learning experiments.
+- [sdran-in-a-box](https://github.com/onosproject/sdran-in-a-box) - Reference deployment for ONOS SD-RAN experimentation.
+- [srsRAN O-RAN SC RIC](https://github.com/srsran/oran-sc-ric) - Ready-to-run near-RT RIC for building xApps against srsRAN.
+- [xDevSM](https://github.com/wineslab/xDevSM) - Framework simplifying xApp development on O-RAN SC.
 
-  - [Tele-LLMs](https://github.com/Ali-maatouk/Tele-LLMs) - Open-source LLMs (1B-8B params) specialized for telecommunications from Yale University
-  - [TelecomGPT](https://arxiv.org/html/2407.09424v1) - First telecom-specific LLM from Khalifa University 6G Centre
-  - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - Specialized RAG framework for 3GPP documents
-  - [LabLabee AI Ask](https://www.lablabee.com/lablabee-ai-ask) - Instant answers from complex telecom standards (3GPP, ETSI, O-RAN Alliance, IETF, GSMA...) and vendor documentation
+### Open RAN and Core Stacks
 
-### RAG and Knowledge Systems
+- [NIST O-RAN Testbed Automation](https://github.com/usnistgov/O-RAN-Testbed-Automation) - Automated 5G O-RAN testbed deployment with xApps.
+- [NVIDIA Aerial](https://developer.nvidia.com/topics/telecommunications/ai-aerial) - GPU-accelerated RAN and AI-RAN software platform.
+- [OCUDU](https://gitlab.com/ocudu) - Linux Foundation open-source CU/DU, successor of the srsRAN Project.
+- [Open5GS](https://github.com/open5gs/open5gs) - Popular open-source 5G core, common in AI/ML testbeds.
+- [OpenAirInterface 5G](https://gitlab.eurecom.fr/oai/openairinterface5g) - Open 5G RAN and core stack used by most AI-RAN testbeds.
 
-  - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - RAG framework with dual-stage query enhancement for 3GPP documents
-  - [RAGFlow](https://github.com/infiniflow/ragflow) - Open-source RAG engine with Agent capabilities (applicable to telecom)
-  - [LlamaIndex](https://github.com/run-llama/llama_index) - Data framework for LLM applications with RAG support
+## Simulation and ML Tooling
 
-### O-RAN AI/ML Projects
+- [Flower](https://flower.ai) - Federated learning framework for privacy-preserving AI across operators and sites.
+- [mobile-env](https://github.com/stefanbschneider/mobile-env) - Gymnasium environment for cell selection and resource allocation.
+- [ns-O-RAN](https://openrangym.com/ran-frameworks/ns-o-ran) - Simulator coupling ns-3 mmWave with the O-RAN E2 interface.
+- [ns3-ai](https://github.com/hust-diangroup/ns3-ai) - Connects ns-3 simulations with AI and RL training loops.
+- [ns3-gym](https://github.com/tkn-tub/ns3-gym) - Wraps ns-3 as an OpenAI Gym environment for reinforcement learning.
+- [NVIDIA FLARE](https://github.com/NVIDIA/NVFlare) - Federated learning platform for cross-silo collaboration.
+- [Sionna](https://github.com/NVlabs/sionna) - Library for learning-based physical layer research and ray tracing.
 
-  - [O-RAN SC AI/ML Framework](https://docs.o-ran-sc.org/en/latest/projects.html) - Stand-alone AI/ML workflow modules for O-RAN
-  - [NIST O-RAN Testbed Automation](https://github.com/usnistgov/O-RAN-Testbed-Automation) - Automation tool for 5G O-RAN testbed deployment with xApps
-  - [OpenRAN Gym](https://openrangym.com) - Open toolbox for O-RAN data collection and reinforcement learning experiments
-  - [Open AI Cellular](https://openaicellular.org) - Open framework for AI-driven cellular RAN control and experimentation
-  - [ONOS RIC Python Apps](https://github.com/onosproject/onos-ric-python-apps) - Python xApps for ONOS RIC including PCI and MLB
-  - [FlexRIC](https://github.com/openaicellular/flexric) - Open-source near-RT RIC and xApp SDK for O-RAN experiments
-  - [sdran-in-a-box](https://github.com/onosproject/sdran-in-a-box) - Reference deployment tooling for ONOS SD-RAN experimentation
+## Agents, RAG and MCP
 
-### Conversational AI Frameworks
-
-  - [Rasa](https://rasa.community/) - Open source conversational AI with advanced NLU and dialogue management
-  - [DeepPavlov](https://deeppavlov.ai/) - Open source framework for production-ready chatbots and NLP
-  - [Botpress](https://github.com/botpress/botpress) - Open source platform for building conversational AI
-  - [Microsoft Bot Framework](https://github.com/microsoft/botframework-sdk) - Comprehensive framework for enterprise bots
-
-## Datasets and Benchmarks
-
-### GSMA Open-Telco LLM Benchmarks
-
-  - [TeleQnA](https://github.com/netop-team/TeleQnA) - A Benchmark dataset for evaluating telecommunications knowledge of large language models
-  - [MM-Telco](https://arxiv.org/abs/2511.13131) - Benchmarks and Multimodal Large Language Models for Telecom Applications
-  - [TeleYAML](https://huggingface.co/datasets/NetoAISolutions/NetBench) - Intent-to-Configuration evaluation dataset
-  - [TeleLogs](https://arxiv.org/abs/2507.21974) - Root-Cause Analysis and network troubleshooting on 5G data
-  - [TeleMath](https://huggingface.co/datasets/netop/TeleMath) - Quantitative engineering reasoning and problem-solving
-
-### Training Datasets
-
-  - [3GPP-TSG](https://huggingface.co/datasets/rasoul-nikbakht/TSpec-LLM) - Curated samples from official 3GPP documents
-  - [Tele-Data](https://github.com/Ali-maatouk/Tele-LLMs) - Comprehensive telecom dataset from arXiv, 3GPP standards, Wikipedia, and Common Crawl
-  - [5G APIs - 3GPP](https://forge.3gpp.org/rep/all/5G_APIs) - OpenAPI Specification Files for 3GPP 5G Core Network
-  - [ETSI NFV API Tests](https://forge.etsi.org/rep/nfv/api-tests) - NFV API conformance test specifications
-  - [DeepMIMO](https://deepmimo.net/) - Channel dataset for deep learning in mmWave and massive MIMO systems
-  - [DeepSig RFML Datasets (RadioML)](https://www.deepsig.ai/datasets/) - RF machine learning datasets (e.g., modulation classification)
-  - [OpenCelliD](https://opencellid.org/) - Global cell tower database for geolocation and mobility analytics
-  - [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) - Common benchmark dataset for telecom churn modeling
-
-## AI Tools and Frameworks
-
-  - [TensorFlow](https://www.tensorflow.org/) - Google's end-to-end open source ML platform
-  - [PyTorch](https://pytorch.org/) - Facebook's open source ML framework
-  - [ONNX](https://onnx.ai/) - Open Neural Network Exchange for model interoperability
-  - [Hugging Face Transformers](https://huggingface.co/docs/transformers) - State-of-the-art NLP library
-  - [LangChain](https://github.com/langchain-ai/langchain) - Framework for developing LLM-powered applications
-  - [MLflow](https://mlflow.org/) - Platform for ML lifecycle management
-  - [Kubeflow](https://www.kubeflow.org/) - ML toolkit for Kubernetes
-  - [Ray](https://www.ray.io/) - Unified framework for scaling AI workloads
-  - [Sionna](https://github.com/NVlabs/sionna) - Open-source library for learning-based communication system research
-  - [ns3-ai](https://github.com/hust-diangroup/ns3-ai) - Integration layer to connect ns-3 simulations with AI/RL training loops
-  - [Flower](https://flower.ai) - Federated learning framework for privacy-preserving AI across operators and sites
-  - [NVIDIA FLARE](https://github.com/NVIDIA/NVFlare) - Federated learning platform for cross-silo collaboration in telecom
+- [Batfish](https://github.com/batfish/batfish) - Network configuration analysis, useful to validate LLM-generated configs.
+- [Juniper Junos MCP Server](https://github.com/Juniper/junos-mcp-server) - Vendor MCP server for Junos devices.
+- [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - MCP server exposing NetBox inventory and IP data to agents.
+- [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic workflow recommending RAN cell-site parameters.
+- [Telco-RAG](https://github.com/netop-team/Telco-RAG) - RAG framework with dual-stage query enhancement for 3GPP documents.
 
 ## AIOps and Network Automation
 
-### Vendor Solutions
+- [HolmesGPT](https://github.com/HolmesGPT/holmesgpt) - LLM agent investigating alerts and root causes in cloud-native stacks.
+- [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) - LLM-powered diagnosis of Kubernetes cluster issues.
+- [Keep](https://github.com/keephq/keep) - Open-source AIOps platform for alert correlation and triage.
+- [Nephio](https://nephio.org/) - Kubernetes-based intent-driven telco network automation.
+- [O-RAN SC Non-RT RIC](https://docs.o-ran-sc.org/en/latest/projects.html) - Non-real-time RIC hosting AI/ML workflows (rApps).
 
-  - [Ericsson TTYN (Talk to Your Network)](https://www.ericsson.com/en/blog/2025/3/talk-to-your-network-igniting-the-ai-revolution-in-autonomous-networks) - Gen AI, AIOps, and AI agent framework for autonomous networks
-  - [Nokia EDA AIOps](https://www.nokia.com/blog/automate-everything-how-data-centers-are-embracing-aiops-and-automation/) - Natural language + agentic AI for network issue resolution
-  - [Google Cloud Network AIOps](https://cloud.google.com/blog/topics/telecommunications/the-autonomous-network-operations-framework-for-csps) - Autonomous Network Operations framework for CSPs
-  - [H2O.ai for Telecommunications](https://h2o.ai/solutions/industry/telecommunications/) - AI platform for telecom use cases
-  - [Cisco AI Solutions](https://www.cisco.com/site/us/en/solutions/artificial-intelligence/index.html) - AI-driven network operations and security
+## Testbeds and Research Programs
 
-### Open Source Solutions
+- [6G Flagship](https://www.6gflagship.com/) - 6G research program including AI-native networking.
+- [6G-SANDBOX](https://6g-sandbox.eu) - European 6G experimentation infrastructure.
+- [Colosseum](https://colosseum.sites.northeastern.edu/) - Large-scale wireless network emulator for AI/ML and O-RAN experiments.
+- [Hexa-X-II](https://hexa-x-ii.eu/) - European 6G flagship project with AI-native network research.
+- [POWDER](https://powderwireless.net) - Open, at-scale 5G, O-RAN and edge testbed.
 
-  - [AI in the Linux Foundation](https://lfaidata.foundation/projects/) - Linux Foundation platform for Open Source Innovation in Artificial Intelligence and Data
-  - [O-RAN SC Non-RT RIC](https://docs.o-ran-sc.org/en/latest/projects.html) - Non-real-time RAN Intelligent Controller with AI/ML
-  - [Agentic AI Foundation](https://aaif.io/) - Advance the adoption of leading open source AI projects
-  - [Nephio](https://nephio.org/) - Kubernetes-based open-source telco automation project for intent-driven network operations
-  - [HolmesGPT](https://github.com/robusta-dev/holmesgpt) - LLM agent for investigating alerts and finding root causes across cloud-native stacks
-  - [Keep](https://github.com/keephq/keep) - Open-source AIOps platform for alert ingestion, correlation, and AI-assisted triage
-  - [K8sGPT](https://github.com/k8sgpt-ai/k8sgpt) - LLM-powered diagnosis of Kubernetes cluster issues
-  - [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic AI workflow for recommending RAN cell-site configuration parameters
+## Standards and Industry Bodies
 
-## Products and Platforms
+- [3GPP AI/ML for NR Air Interface](https://www.3gpp.org/technologies/ai-ml-nr) - Release 18 to 20 work on CSI, beam management and positioning.
+- [3GPP TS 28.105](https://www.etsi.org/deliver/etsi_ts/128100_128199/128105/19.03.00_60/ts_128105v190300p.pdf) - AI/ML management specification (SA5).
+- [AI-RAN Alliance](https://ai-ran.org/) - Industry alliance for AI-for-RAN and AI-on-RAN architectures.
+- [CAMARA](https://camaraproject.org/) - Open network APIs, with work on exposing them to AI agents via MCP.
+- [ETSI ENI](https://www.etsi.org/technologies/artificial-intelligence-automation/) - Experiential Networked Intelligence and other ETSI AI standards.
+- [ETSI ZSM](https://www.etsi.org/technologies/ict-infrastructure-operations/) - Zero-touch network and service management.
+- [GSMA Open-Telco LLM Benchmarks](https://www.gsma.com/solutions-and-impact/technologies/artificial-intelligence/open-telco-llm-benchmarks/) - GSMA program behind the telecom LLM benchmarks.
+- [IETF MCP for Network Management](https://datatracker.ietf.org/doc/draft-yang-nmrg-mcp-nm/) - Draft on applying MCP to network management.
+- [ITU-T FG-AN](https://www.itu.int/en/ITU-T/focusgroups/an/Pages/default.aspx) - Focus group on autonomous networks.
+- [Linux Foundation AI & Data](https://lfaidata.foundation/) - Open-source AI and data projects.
+- [O-RAN Alliance AI/ML Workflow Specification](https://specifications.o-ran.org/download?id=998) - AI/ML workflow description and requirements for Open RAN.
+- [TIP AI/ML Project Group](https://www.telecominfraproject.com/telcoai) - AI/ML for network optimization and automation.
+- [TM Forum Autonomous Networks](https://tmforum.org/missions/autonomous-networks) - Autonomy levels and reference architectures.
 
-  - [LabLabee AI Test](https://www.lablabee.com/lablabee-ai-test) - Full-Lifecycle Testing, from Design to Insights
-  - [H2O.ai Telecom Solutions](https://h2o.ai/solutions/industry/telecommunications/) - AI platform for churn prediction, network optimization
-  - [Tupl](https://tupl.com/) - AI for telecom network operations
-  - [NVIDIA AI Enterprise for Telecom](https://www.nvidia.com/en-us/industries/telecommunications/) - GPU-accelerated AI for 5G and network automation
-  - [AWS for Telecom](https://aws.amazon.com/telecom/) - Cloud and AI services for telecom industry
-  - [Google Cloud for Telecommunications](https://cloud.google.com/solutions/telecommunications) - Cloud + AI solutions for telecom operators
-  - [NVIDIA Aerial](https://developer.nvidia.com/industries/telecommunications/ai-aerial) - GPU-accelerated RAN and AI-RAN software platform
-  - [Amdocs amAIz Suite](https://www.amdocs.com/products-services/amaiz-suite) - Enterprise GenAI and agents for CSP operations and customer experience
+## Learning
 
-## Industry Initiatives
+### Surveys and Papers
 
-  - [GSMA Foundry AI](https://www.gsma.com/solutions-and-impact/technologies/artificial-intelligence/) - GSMA AI initiatives including Open-Telco LLM
-  - [TIP AI/ML Project Group](https://www.telecominfraproject.com/telcoai) - AI/ML for network optimization and automation
-  - [AI-RAN Alliance](https://ai-ran.org/) - Industry alliance accelerating AI for RAN and AI-RAN architectures
-  - [TM Forum Autonomous Networks](https://tmforum.org/missions/autonomous-networks) - Industry program defining autonomy levels and reference architectures
-  - [Linux Foundation AI & Data](https://lfaidata.foundation/) - Open source AI projects and collaboration
-  - [ETSI ENI](https://www.etsi.org/technologies/experiential-networked-intelligence) - Experiential Networked Intelligence standards
-  - [ITU AI for Good](https://aiforgood.itu.int/) - UN AI initiatives including telecom applications
-  - [O-RAN Alliance AI/ML Workgroup](https://specifications.o-ran.org/download?id=998) - AI/ML specifications for Open RAN
-  - [3GPP SA5 AI/ML](https://www.etsi.org/deliver/etsi_ts/128100_128199/128105/19.03.00_60/ts_128105v190300p.pdf) - AI/ML management specifications (3GPP and ETSI)
-  - [ETSI ZSM](https://www.etsi.org/technologies/zero-touch-network-service-management) - Zero-touch Network and Service Management specifications
-  - [ITU-T Focus Group on Autonomous Networks (FG-AN)](https://www.itu.int/en/ITU-T/focusgroups/an/Pages/default.aspx) - Global collaboration on autonomous networks and AI-native telecom
+- [An Introduction to Deep Learning for the Physical Layer](https://arxiv.org/abs/1702.00832) - Foundational paper on end-to-end learned communications.
+- [Artificial Intelligence for 5G and 6G Networks: Taxonomy-Based Survey](https://www.mdpi.com/2227-7080/13/12/559) - Survey of AI in mobile networks.
+- [Artificial Intelligence in Telecommunications (WEF 2025)](https://reports.weforum.org/docs/WEF_Artificial_Intelligence_in_Telecommunications_2025.pdf) - Industry analysis of AI in telecom.
+- [Deep Reinforcement Learning for Radio Resource Allocation: A Survey](https://arxiv.org/abs/2106.00574) - DRL techniques for radio resource management.
+- [Large Language Model (LLM) for Telecommunications: A Comprehensive Survey](https://arxiv.org/abs/2405.10825) - Principles, key techniques and opportunities.
+- [Large Language Models for Networking](https://arxiv.org/abs/2311.17474) - Applications, enabling techniques and challenges.
+- [Large Language Models for Telecom: Forthcoming Impact on the Industry](https://arxiv.org/abs/2308.06013) - Widely cited overview of LLMs in telecom.
+- [Network Digital Twin for 6G and Beyond](https://arxiv.org/abs/2506.01609) - End-to-end view of digital twins across network domains.
+- [RAN Intelligent Controller: From Open-Source Implementation to Real-World Validation](https://www.sciencedirect.com/science/article/pii/S2405959524000067) - O-RAN RIC AI/ML validation.
+- [Solving AI Foundational Model Latency with Telco Infrastructure](https://arxiv.org/abs/2504.03708) - Architectural patterns for telco-hosted AI inference.
+
+### Books
+
+- [AI and Machine Learning for Network and Security Management](https://www.wiley.com/en-us/AI+and+Machine+Learning+for+Network+and+Security+Management-p-9781119835875) - AI for network operations and security (Wiley-IEEE Press).
+- [Applications of Machine Learning in Wireless Communications](https://shop.theiet.org/applications-of-machine-learning-in-wireless-communications) - Practical ML use cases for wireless (IET).
+- [Artificial Intelligence for Future Networks](https://www.wiley.com/en-us/Artificial+Intelligence+for+Future+Networks-p-9781394227921) - AI/ML in B5G and 6G architectures (Wiley-IEEE Press).
+- [Machine Learning and Wireless Communications](https://www.cambridge.org/core/books/machine-learning-and-wireless-communications/7B9232F97E99598A26368EAE323A9AF9) - ML foundations and applications for wireless (Cambridge).
+- [Machine Learning for Future Wireless Communications](https://www.wiley.com/en-us/Machine+Learning+for+Future+Wireless+Communications-p-9781119562252) - ML in next-generation wireless systems (Wiley).
+- [Wireless Communications and Machine Learning](https://www.cambridge.org/highereducation/books/wireless-communications-and-machine-learning/89C6FA4941FDB08A242870C4A56E4B2B) - Textbook covering deep learning for channel modeling and estimation (Cambridge).
+
+### Courses and Trainings
+
+- [Intel Telco Cloud Technologies](https://www.coursera.org/learn/intel-telco-cloud-technologies) - Telco cloud and AI foundations.
+- [Network Transformation](https://www.coursera.org/learn/network-transformation-101) - Network evolution and AI integration.
+- [Sionna Tutorials](https://nvlabs.github.io/sionna/) - Notebooks on learned PHY, ray tracing and link-level simulation.
+
+### Communities, Venues and Challenges
+
+- [GSMA AI Telco Troubleshooting Challenge](https://zindi.world/competitions/the-ai-telco-troubleshooting-challenge) - Competition on LLM-based network troubleshooting.
+- [IEEE ComSoc Machine Learning for Communications ETI](https://mlc.committees.comsoc.org) - Community hub for ML in communications.
+- [IEEE ComSoc Technology Blog](https://techblog.comsoc.org/category/open-source-telecom-software/) - News on open-source telecom software and AI.
+- [IEEE ICMLCN](https://ieee-icmlcn.org/) - Conference on machine learning for communication and networking.
+- [IEEE TMLCN](https://www.comsoc.org/publications/journals/ieee-tmlcn) - Journal on machine learning in communications and networking.
+- [ITU AI for Good ML Challenges](https://aiforgood.itu.int/machine-learning-challenges/) - Yearly global competitions (formerly the AI/ML in 5G Challenge) with operator-provided problems.
+
+## Commercial Platforms
+
+Vendor offerings, listed for reference. They are not endorsements.
+
+- [Amdocs amAIz](https://www.amdocs.com/products-services/amaiz-suite) - GenAI and agents for CSP operations and customer experience.
+- [AWS for Telecom](https://aws.amazon.com/telecom/) - Cloud and AI services for operators.
+- [Cisco AI](https://www.cisco.com/site/us/en/solutions/artificial-intelligence/index.html) - AI-driven network operations and security.
+- [Ericsson Talk to Your Network](https://www.ericsson.com/en/blog/2025/3/talk-to-your-network-igniting-the-ai-revolution-in-autonomous-networks) - GenAI and agent framework for autonomous networks.
+- [Google Cloud for Telecommunications](https://cloud.google.com/solutions/telecommunications) - Cloud and AI solutions, including autonomous network operations.
+- [H2O.ai for Telecommunications](https://h2o.ai/solutions/industry/telecommunications/) - AI platform for churn, network optimization and more.
+- [Nokia EDA](https://www.nokia.com/blog/automate-everything-how-data-centers-are-embracing-aiops-and-automation/) - Natural-language and agentic AI for network operations.
+- [NVIDIA for Telecommunications](https://www.nvidia.com/en-us/industries/telecommunications/) - GPU-accelerated AI for 5G and network automation.
+- [Tupl](https://tupl.com/) - AI for telecom network operations.
+
+## Related Lists
+
+- [Awesome 5G](https://github.com/calee0219/awesome-5g) - 5G projects and resources.
+- [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM) - Large language model resources.
+- [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning) - ML frameworks and libraries.
+- [Awesome Production Machine Learning](https://github.com/EthicalML/awesome-production-machine-learning) - MLOps tools and frameworks.
+- [Awesome Telco](https://github.com/ravens/awesome-telco) - Telecom resources and projects.
+- [Awesome Telco Cloud](https://github.com/Epoch314/awesome-telco-cloud) - Telco cloud projects and resources.
+
+## Contributing
+
+Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first.
