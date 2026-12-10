@@ -213,6 +213,7 @@ Vendor offerings, listed for reference. They are not endorsements.
 - [Ericsson Talk to Your Network](https://www.ericsson.com/en/blog/2025/3/talk-to-your-network-igniting-the-ai-revolution-in-autonomous-networks) - GenAI and agent framework for autonomous networks.
 - [Google Cloud for Telecommunications](https://cloud.google.com/solutions/telecommunications) - Cloud and AI solutions, including autonomous network operations.
 - [H2O.ai for Telecommunications](https://h2o.ai/solutions/industry/telecommunications/) - AI platform for churn, network optimization and more.
+- [LabLabee AI](https://www.lablabee.com/) - Telecom AI assistant for standards and AI-driven testing.
 - [Nokia EDA](https://www.nokia.com/blog/automate-everything-how-data-centers-are-embracing-aiops-and-automation/) - Natural-language and agentic AI for network operations.
 - [NVIDIA for Telecommunications](https://www.nvidia.com/en-us/industries/telecommunications/) - GPU-accelerated AI for 5G and network automation.
 - [Tupl](https://tupl.com/) - AI for telecom network operations.
