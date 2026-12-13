@@ -200,9 +200,9 @@ Inclusion test: for a telco object — site, cell, slice, service, customer, inc
 
 ### Telco Anchors and Validation
 
-- See [Datasets](#datasets) for the GSMA 3GPP Knowledge Graph and standards corpora.
-- See [Agents, RAG and MCP](#agents-rag-and-mcp) for NetBox MCP, Batfish and other source-of-truth or validation tools.
-- See [Standards and Industry Bodies](#standards-and-industry-bodies) for CAMARA, TM Forum, 3GPP and related semantic anchors.
+- See **Datasets** for the GSMA 3GPP Knowledge Graph and standards corpora.
+- See **Agents, RAG and MCP** for NetBox MCP, Batfish and other source-of-truth or validation tools.
+- See **Standards and Industry Bodies** for CAMARA, TM Forum, 3GPP and related semantic anchors.
 
 ## AIOps and Network Automation
 
