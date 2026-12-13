@@ -8,6 +8,8 @@ This list focuses on resources that are **specific to telecom**. For general ML 
 
 - [Start Here](#start-here)
 - [Telecom Foundation Models](#telecom-foundation-models)
+  - [Wireless and RF Foundation Models](#wireless-and-rf-foundation-models)
+  - [Telecom World Models](#telecom-world-models)
 - [Benchmarks and Leaderboards](#benchmarks-and-leaderboards)
 - [Datasets](#datasets)
   - [Standards and Telecom Text Corpora](#standards-and-telecom-text-corpora)
@@ -21,6 +23,7 @@ This list focuses on resources that are **specific to telecom**. For general ML 
 - [Industrial and Private 5G](#industrial-and-private-5g)
 - [Simulation and ML Tooling](#simulation-and-ml-tooling)
 - [Agents, RAG and MCP](#agents-rag-and-mcp)
+- [Context Layers, Ontologies and Agent Governance](#context-layers-ontologies-and-agent-governance)
 - [AIOps and Network Automation](#aiops-and-network-automation)
 - [Testbeds and Research Programs](#testbeds-and-research-programs)
 - [Standards and Industry Bodies](#standards-and-industry-bodies)
@@ -46,6 +49,28 @@ New to the field? Start with these, all listed in their sections below:
 - [ORANSight-2.0](https://arxiv.org/abs/2503.05200) - Family of foundational LLMs specialized for O-RAN.
 - [Tele-LLMs](https://github.com/Ali-maatouk/Tele-LLMs) - Open-source 1B-8B LLMs specialized for telecommunications (Yale).
 - [TelecomGPT](https://arxiv.org/abs/2407.09424) - Framework to build telecom-specific LLMs (Khalifa University).
+
+### Wireless and RF Foundation Models
+
+- [LEMMO](https://github.com/N1rv4n4/LEMMO) - Large EM model for long raw IQ recordings, with a 1.38 TB signal corpus.
+- [LWM-Spectro](https://huggingface.co/wi-lab/lwm-spectro) - Spectrogram foundation model with per-protocol experts (Arizona State).
+- [MERLIN](https://arxiv.org/abs/2603.08174) - Multimodal LLM for electromagnetic signals, robust at low SNR, with EM-Bench.
+- [PReD](https://arxiv.org/abs/2603.28183) - EM foundation model for signal perception, recognition and decision, with PReD-Bench.
+- [Radio-FM](https://arxiv.org/abs/2608.05793) - IQ foundation model pretrained on 15 radio datasets.
+- [RF-Analyzer](https://arxiv.org/abs/2605.04676) - Live SDR test of whether RF VLMs trained on synthetic data transfer over the air.
+- [RF-GPT](https://arxiv.org/abs/2602.14833) - Vision-language model that answers questions on RF spectrograms (Khalifa University).
+- [RFGPT-S1](https://arxiv.org/abs/2612.14949) - Turns an RF language model into calibrated one-pass decisions within a few radio frames.
+- [WavesFM](https://github.com/AhmedTarek62/wavesfm) - Multimodal wireless foundation model for IQ, spectrograms and CSI (University of Calgary).
+
+### Telecom World Models
+
+- [Against the Monolithic Wireless World Model](https://arxiv.org/abs/2605.16689) - Counter-view arguing for composable, agentic stacks (TUM, IBM Research).
+- [Agentic World Modeling for 6G](https://arxiv.org/abs/2511.02748) - What-if KPI forecasting under PRB actions for O-RAN near-RT control.
+- [Mobile Network Control with a World Model](https://arxiv.org/abs/2607.17747) - Uncertainty-aware world model for cell energy saving (Ericsson Research).
+- [MobiWM](https://arxiv.org/abs/2604.08199) - World model for cell traffic under power and tilt changes, on 31,900 cells (Tsinghua).
+- [RadioDreamer](https://arxiv.org/abs/2610.29382) - Action-conditioned radio map forecasting and imagination-based planning.
+- [RAN-JEPA](https://arxiv.org/abs/2610.17584) - JEPA world model for cell sleep control, tested on a 4-cell 5G testbed (Tsinghua AIR).
+- [Telecom World Models](https://arxiv.org/abs/2604.06882) - Three-layer design joining field, dynamics and LLM layers for 6G (Khalifa University).
 
 ## Benchmarks and Leaderboards
 
@@ -157,6 +182,27 @@ New to the field? Start with these, all listed in their sections below:
 - [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - MCP server exposing NetBox inventory and IP data to agents.
 - [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic workflow recommending RAN cell-site parameters.
 - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - RAG framework with dual-stage query enhancement for 3GPP documents.
+
+## Context Layers, Ontologies and Agent Governance
+
+Enterprise context resources belong here only when they transfer to telecom: OSS/BSS, network operations, standards, private 5G, or agent control. Generic RAG and chatbot tooling stay out.
+
+Inclusion test: for a telco object — site, cell, slice, service, customer, incident — can it say what it means, where the information came from, who may access it, how it was validated, and how it maps to telco standards and systems?
+
+### Build the Semantic Map
+
+- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Open library that drafts an ontology from schemas, metadata and query history, reconciles definitions across systems, and serves context to agents through MCP, CLI and API. Expert certification remains essential.
+- [AWS Context Ontology Accelerator](https://aws.github.io/context-ontology-accelerator/) - Open-source accelerator for AI-assisted ontology induction with human review, built on OWL, RDF and SHACL, stored in a customer-owned knowledge graph and exposed through MCP.
+
+### Govern and Share Context
+
+- [AWS Context](https://aws.amazon.com/fr/data/context/) - Governed context graph across data, documents and applications, with review policies, access controls and source references for agent answers.
+
+### Telco Anchors and Validation
+
+- See [Datasets](#datasets) for the GSMA 3GPP Knowledge Graph and standards corpora.
+- See [Agents, RAG and MCP](#agents-rag-and-mcp) for NetBox MCP, Batfish and other source-of-truth or validation tools.
+- See [Standards and Industry Bodies](#standards-and-industry-bodies) for CAMARA, TM Forum, 3GPP and related semantic anchors.
 
 ## AIOps and Network Automation
 
