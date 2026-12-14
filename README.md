@@ -191,15 +191,26 @@ Inclusion test: for a telco object — site, cell, slice, service, customer, inc
 
 ### Build the Semantic Map
 
-- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Open library that drafts an ontology from schemas, metadata and query history, reconciles definitions across systems, and serves context to agents through MCP, CLI and API. Expert certification remains essential.
 - [AWS Context Ontology Accelerator](https://aws.github.io/context-ontology-accelerator/) - Open-source accelerator for AI-assisted ontology induction with human review, built on OWL, RDF and SHACL, stored in a customer-owned knowledge graph and exposed through MCP.
+- [LinkML](https://linkml.io/linkml/data/validating-data.html) - Schema language generating JSON Schema, SHACL, RDF and validators.
+- [Morph-KGC](https://morph-kgc.readthedocs.io/en/latest/documentation/) - RML engine materializing RDF knowledge graphs from heterogeneous sources.
+- [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Open library that drafts an ontology from schemas, metadata and query history, reconciles definitions across systems, and serves context to agents through MCP, CLI and API. Expert certification remains essential.
+- [Ontop](https://github.com/ontop/ontop) - Virtual knowledge graph answering SPARQL over relational databases via ontology mappings.
+- [ROBOT](https://robot.obolibrary.org/reason) - Ontology workflow automation for reasoning, validation, reporting and releases.
 
 ### Govern and Share Context
 
 - [AWS Context](https://aws.amazon.com/fr/data/context/) - Governed context graph across data, documents and applications, with review policies, access controls and source references for agent answers.
+- [DataHub](https://github.com/datahub-project/datahub) - Metadata graph with lineage, glossary, ownership, policies and agent context delivery.
+- [Open Policy Agent](https://www.openpolicyagent.org/docs) - Policy-as-code engine for agent actions, access decisions and audit trails.
+- [OpenFGA](https://openfga.dev/docs/concepts) - Relationship-based authorization for fine-grained agent access to network objects.
+- [OpenLineage](https://openlineage.io/) - Open lineage standard and libraries for dataset, job and run provenance.
+- [OpenShell](https://github.com/ai-openshell/openshell) - CNCF sandbox runtime enforcing agent isolation, credentials and Cedar policies.
 
 ### Telco Anchors and Validation
 
+- [Infrahub](https://github.com/opsmill/infrahub) - Graph source of truth for network objects, schema, lineage and versioned change review.
+- [pySHACL](https://github.com/RDFLib/pySHACL) - SHACL validator checking RDF context graphs against explicit shape constraints.
 - See **Datasets** for the GSMA 3GPP Knowledge Graph and standards corpora.
 - See **Agents, RAG and MCP** for NetBox MCP, Batfish and other source-of-truth or validation tools.
 - See **Standards and Industry Bodies** for CAMARA, TM Forum, 3GPP and related semantic anchors.
