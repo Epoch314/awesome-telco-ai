@@ -36,9 +36,17 @@ This list focuses on resources that are **specific to telecom**. For general ML 
 
 ## Start Here
 
-New to the field? Start with these, all listed in their sections below:
+Awesome Telco AI is the open map of AI for telecom networks: models, benchmarks, datasets, AI-RAN, agents, context governance and field evidence. It is curated for people who need signal, not vendor theatre.
 
-**Read** the *Large Language Models for Telecom* overview paper. **Compare** models on the GSMA Open Telecom LLM Leaderboard. **Evaluate** with TeleQnA. **Build** a 3GPP assistant with Telco-RAG. **Experiment** with the radio in Sionna and with O-RAN control in OpenRAN Gym.
+**If you research Telco AI:** start with **Telecom Foundation Models**, compare claims in **Benchmarks and Leaderboards**, then check what data exists in **Datasets**. Read the Large Language Models for Telecom overview, compare models on the GSMA Open Telecom LLM Leaderboard, and evaluate with TeleQnA before believing a demo.
+
+**If you build or operate networks:** start with **RAN, O-RAN and AI-RAN**, then **AIOps and Network Automation** and **Testbeds and Research Programs**. Experiment with Sionna for the radio, OpenRAN Gym for O-RAN control, and look for field numbers before accepting an AI-RAN claim.
+
+**If you build agents for telecom:** start with **Agents, RAG and MCP**, then **Context Layers, Ontologies and Agent Governance**. Build a 3GPP assistant with Telco-RAG, validate generated configuration before action, and treat meaning, provenance and permissions as part of the control plane.
+
+**If you work on 6G or private 5G:** start with **6G**, **Industrial and Private 5G** and **Standards and Industry Bodies**. Separate deployed systems, field trials and roadmap language; the difference matters.
+
+Contributions are welcome when a resource is specific to telecom, backed by a primary source, and clear about evidence or limits. Generic ML tooling stays out.
 
 ## Telecom Foundation Models
 
