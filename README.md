@@ -22,6 +22,7 @@ This list focuses on resources that are **specific to telecom**. For general ML 
 - [6G](#6g)
 - [Industrial and Private 5G](#industrial-and-private-5g)
 - [Simulation and ML Tooling](#simulation-and-ml-tooling)
+- [Inference and Deployment](#inference-and-deployment)
 - [Agents, RAG and MCP](#agents-rag-and-mcp)
 - [Context Layers, Ontologies and Agent Governance](#context-layers-ontologies-and-agent-governance)
 - [AIOps and Network Automation](#aiops-and-network-automation)
@@ -182,6 +183,35 @@ Contributions are welcome when a resource is specific to telecom, backed by a pr
 - [ns3-gym](https://github.com/tkn-tub/ns3-gym) - Wraps ns-3 as an OpenAI Gym environment for reinforcement learning.
 - [NVIDIA FLARE](https://github.com/NVIDIA/NVFlare) - Federated learning platform for cross-silo collaboration.
 - [Sionna](https://github.com/NVlabs/sionna) - Library for learning-based physical layer research and ray tracing.
+
+## Inference and Deployment
+
+Telcos deploy on-premise: core, edge, RAN sites and sovereign clouds. Inference tools belong here when they help place, size, serve or govern models under latency, residency, energy and failure-domain constraints.
+
+### Inference Engines
+
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Lightweight LLM inference on CPU and edge hardware with minimal setup.
+- [SGLang](https://github.com/sgl-project/sglang) - Serving framework with RadixAttention prefix reuse for shared-context workloads.
+- [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA library for optimized LLM inference on NVIDIA GPUs.
+- [vLLM](https://github.com/vllm-project/vllm) - High-throughput LLM serving engine with PagedAttention and continuous batching.
+
+### Serving and Orchestration
+
+- [KServe](https://github.com/kserve/kserve) - Kubernetes-native model serving with autoscaling and LLMInferenceService.
+- [llm-d](https://github.com/llm-d/llm-d) - Kubernetes-native distributed inference with cache-aware routing above vLLM.
+- [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo) - Datacenter-scale inference orchestration with disaggregated prefill and decode.
+- [Ray Serve](https://github.com/ray-project/ray) - Scalable model serving and composition on Ray for production APIs.
+- [Triton Inference Server](https://github.com/triton-inference-server/server) - Multi-framework inference server for GPU, CPU and edge deployments.
+
+### Edge and On-Premise Runtimes
+
+- [Ollama](https://github.com/ollama/ollama) - Local model runtime for private, on-premise LLM deployment and testing.
+- [ONNX Runtime](https://github.com/microsoft/onnxruntime) - Cross-platform inference runtime for ONNX models on CPU, GPU and edge.
+- [OpenVINO](https://github.com/openvinotoolkit/openvino) - Intel toolkit for optimized inference on CPU, GPU and NPU edge devices.
+
+### Sizing and Placement
+
+- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) - Estimates LLM inference memory for sizing models at edge, RAN or core.
 
 ## Agents, RAG and MCP
 
