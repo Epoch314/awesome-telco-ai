@@ -1,0 +1,33 @@
+
+name: Correction or broken link
+description: Report a wrong claim, stale entry, duplicate or broken link.
+title: "Fix: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections make the map trustworthy. Please point to the exact entry and the primary source that supports the fix.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry or section
+      placeholder: Example — Benchmarks and Leaderboards / TeleQnA
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source for the correction
+      placeholder: https://
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested fix
+      description: Keep descriptions short, factual and under 100 characters when proposing replacement text.

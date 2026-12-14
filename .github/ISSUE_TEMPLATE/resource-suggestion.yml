@@ -1,0 +1,76 @@
+name: Suggest a Telco AI resource
+description: Propose a model, benchmark, dataset, tool, standard or field result for Awesome Telco AI.
+title: "Add: "
+labels: ["curation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping build the open map of Telco AI. Resources must be specific to telecom, backed by a primary source, and clear about evidence or limits.
+  - type: input
+    id: resource-name
+    attributes:
+      label: Resource name
+      placeholder: Example — CTBench
+    validations:
+      required: true
+  - type: input
+    id: primary-source
+    attributes:
+      label: Primary source URL
+      description: Paper, official docs, dataset page, code repository or operator/vendor release. Avoid secondary summaries when a primary source exists.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Suggested section
+      options:
+        - Telecom Foundation Models
+        - Benchmarks and Leaderboards
+        - Datasets
+        - RAN, O-RAN and AI-RAN
+        - 6G
+        - Industrial and Private 5G
+        - Simulation and ML Tooling
+        - Agents, RAG and MCP
+        - Context Layers, Ontologies and Agent Governance
+        - AIOps and Network Automation
+        - Testbeds and Research Programs
+        - Standards and Industry Bodies
+        - Learning
+        - Commercial Platforms
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why-telco-ai
+    attributes:
+      label: Why does this belong in Telco AI?
+      description: Explain the telecom-specific value in two or three sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, adoption or limits
+      description: Citations, users, deployment, benchmark results, maintenance status, or known limitations. Distinguish field evidence from vendor maxima.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the list and this is not already included.
+          required: true
+        - label: This is specific to telecom, not generic ML/LLM tooling.
+          required: true
+        - label: I disclosed any affiliation with this resource below.
+          required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation disclosure
+      placeholder: None, author, maintainer, employee, customer, other
+    validations:
+      required: true
