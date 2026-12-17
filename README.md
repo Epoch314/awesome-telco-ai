@@ -275,6 +275,7 @@ Inclusion test: for a telco object — site, cell, slice, service, customer, inc
 ### Govern and Share Context
 
 - [AWS Context](https://aws.amazon.com/fr/data/context/) - Governed context graph across data, documents and applications, with review policies, access controls and source references for agent answers.
+- [Databricks Unity Ontology](https://github.com/unitycatalog/unitycatalog/tree/ontology) - Governed ontology and context layer in Unity Catalog, with MCP/APIs; initial OSS prototype branch.
 - [DataHub](https://github.com/datahub-project/datahub) - Metadata graph with lineage, glossary, ownership, policies and agent context delivery.
 - [Open Policy Agent](https://www.openpolicyagent.org/docs) - Policy-as-code engine for agent actions, access decisions and audit trails.
 - [OpenFGA](https://openfga.dev/docs/concepts) - Relationship-based authorization for fine-grained agent access to network objects.
