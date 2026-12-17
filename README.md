@@ -4,6 +4,8 @@
 
 This list focuses on resources that are **specific to telecom**. For general ML and LLM tooling, see the related lists at the end.
 
+Long-form analysis lives on the [Epoch314 blog](https://epoch314.github.io/) — the citable layer behind this map, with the signal on [X @IamEpoch314](https://x.com/IamEpoch314).
+
 ## Contents
 
 - [Start Here](#start-here)
