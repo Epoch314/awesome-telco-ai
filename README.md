@@ -24,6 +24,7 @@ This list focuses on resources that are **specific to telecom**. For general ML 
 - [Simulation and ML Tooling](#simulation-and-ml-tooling)
 - [Inference and Deployment](#inference-and-deployment)
 - [Agents, RAG and MCP](#agents-rag-and-mcp)
+- [Decision Models](#decision-models)
 - [Context Layers, Ontologies and Agent Governance](#context-layers-ontologies-and-agent-governance)
 - [AIOps and Network Automation](#aiops-and-network-automation)
 - [Testbeds and Research Programs](#testbeds-and-research-programs)
@@ -220,6 +221,39 @@ Telcos deploy on-premise: core, edge, RAN sites and sovereign clouds. Inference 
 - [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - MCP server exposing NetBox inventory and IP data to agents.
 - [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic workflow recommending RAN cell-site parameters.
 - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - RAG framework with dual-stage query enhancement for 3GPP documents.
+
+## Decision Models
+
+Decision models return probabilities over caller-defined answers instead of generating text. They belong here when they route requests, triage tickets or alarms, gate agent actions, or escalate low-confidence cases to a larger model or a human. Pin versions, calibrate thresholds on labelled operator data, and check licence and data residency before production use.
+
+### Open and Self-Hosted
+
+- [Base Labs Decision Models](https://docs.baseten.co/inference/model-apis/decision-models) - Open and hosted System One family for ticket routing with probability thresholds.
+- [Clef](https://huggingface.co/Cloudflare/clef) - Apache-2.0 Cloudflare decision models for routing, escalation and guardrail gates.
+- [Decision 3.0 (d3)](https://vllm-sr.ai/docs/model-runtime/supported-models/overview/) - Apache-2.0 multimodal decision models served behind a System One API.
+- [Drex](https://www.nace.ai/drex) - Decision models for calibrated choice, scoring and next-action selection.
+- [GLiDE](https://docs.fastino.ai/concepts/models) - Fastino structured decision models for routing, tool selection and escalation.
+- [GLiNER2.5-Decide](https://fastino.ai/models/fastino-models) - Compact Apache-2.0 classifier for caller-supplied labels, CPU and air-gapped use.
+- [Kev](https://github.com/jaredpalmer/kev) - Apache-2.0 Jev-compatible decision models for self-hosted calibration work.
+- [Laya](https://github.com/NandhaKishorM/laya) - Small Apache-2.0 encoders for pick-one, score and yes-no triage decisions.
+- [Liquid AI d1](https://docs.liquid.ai/lfm/models/decision-models) - Hosted and open decision models for routing, triage, guardrails and voice.
+- [NVIDIA Nemotron 3.5 Decision](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents) - Open 8B decision model for routing, triage, policy gates and escalation.
+- [Perplexity Decider](https://docs.perplexity.ai/docs/decisions/decisions) - Open and hosted decider for routing, grading, guardrails and span extraction.
+- [Strands Decider](https://github.com/strands-labs/strands-decider) - Apache-2.0 deciders with code, training recipes and calibrated escalation.
+
+### Hosted APIs
+
+- [Alibaba Cloud decision-model](https://www.alibabacloud.com/help/en/model-studio/decision-model-stable) - Hosted decision model for ticket routing, moderation and agent routing.
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) - Hosted multimodal decisions for call triage, tool selection and policy checks.
+- [Jev](https://typesafe.ai/blog/dont-call-it-a-decision-model) - TypeSafe System One judgments for triage, routing and human-review escalation.
+- [Microsoft-Decision-1.1](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision) - Hosted Foundry decision model for routing, severity and workflow gates.
+- [OpenAI Decisions API](https://openai.com/index/decisions-api/) - Hosted predicate, choice and score decisions for routing and escalation.
+- [SubQ Snap](https://subq.ai/snap) - Long-context hosted decisions over incident histories, logs and runbooks.
+
+### Decision Benchmarks
+
+- [Artificial Analysis Decision Index](https://artificialanalysis.ai/methodology/decision-index) - Independent decision benchmark with cost and time per task; check version.
+- [Decision Index (Hugging Face)](https://huggingface.co/datasets/multimodalart/decision-index-leaderboard) - Open typed-decision leaderboard and kit; qualify version and public score.
 
 ## Context Layers, Ontologies and Agent Governance
 
