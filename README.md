@@ -150,6 +150,7 @@ Contributions are welcome when a resource is specific to telecom, backed by a pr
 - [NIST O-RAN Testbed Automation](https://github.com/usnistgov/O-RAN-Testbed-Automation) - Automated 5G O-RAN testbed deployment with xApps.
 - [NVIDIA Aerial](https://developer.nvidia.com/topics/telecommunications/ai-aerial) - GPU-accelerated RAN and AI-RAN software platform.
 - [OCUDU](https://gitlab.com/ocudu) - Linux Foundation open-source CU/DU, successor of the srsRAN Project.
+- [OCUDU Testmode](https://docs.ocudu.org/tutorials/testmode/) - Load-test gNB-DU without radio hardware via ru_dummy, ru_emu and testmode.
 - [Open5GS](https://github.com/open5gs/open5gs) - Popular open-source 5G core, common in AI/ML testbeds.
 - [OpenAirInterface 5G](https://gitlab.eurecom.fr/oai/openairinterface5g) - Open 5G RAN and core stack used by most AI-RAN testbeds.
 
