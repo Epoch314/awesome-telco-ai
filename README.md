@@ -349,6 +349,7 @@ Inclusion test: for a telco object — site, cell, slice, service, customer, inc
 ### Courses and Trainings
 
 - [Intel Telco Cloud Technologies](https://www.coursera.org/learn/intel-telco-cloud-technologies) - Telco cloud and AI foundations.
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering) - Harness course for reliable agents; state, scope and verification for network agents.
 - [Network Transformation](https://www.coursera.org/learn/network-transformation-101) - Network evolution and AI integration.
 - [Sionna Tutorials](https://nvlabs.github.io/sionna/) - Notebooks on learned PHY, ray tracing and link-level simulation.
 
