@@ -26,6 +26,7 @@ Long-form analysis lives on the [Epoch314 blog](https://epoch314.github.io/) —
 - [Simulation and ML Tooling](#simulation-and-ml-tooling)
 - [Inference and Deployment](#inference-and-deployment)
 - [Agents, RAG and MCP](#agents-rag-and-mcp)
+- [Voice AI](#voice-ai)
 - [Decision Models](#decision-models)
 - [Context Layers, Ontologies and Agent Governance](#context-layers-ontologies-and-agent-governance)
 - [AIOps and Network Automation](#aiops-and-network-automation)
@@ -224,6 +225,34 @@ Telcos deploy on-premise: core, edge, RAN sites and sovereign clouds. Inference 
 - [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - MCP server exposing NetBox inventory and IP data to agents.
 - [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic workflow recommending RAN cell-site parameters.
 - [Telco-RAG](https://github.com/netop-team/Telco-RAG) - RAG framework with dual-stage query enhancement for 3GPP documents.
+
+## Voice AI
+
+Voice belongs here when it carries a call, an assistant or an alert: live translation, network voice agents, IVR and emergency communication under latency, language and residency constraints.
+
+### Speech Recognition
+
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - CTranslate2 Whisper inference for fast on-premise call transcription.
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Whisper inference on CPU and edge hardware for private voice workloads.
+- [WhisperX](https://github.com/m-bain/whisperX) - Word timestamps and diarization for searchable call recordings.
+
+### Speech Synthesis
+
+- [Coqui TTS](https://github.com/idiap/coqui-ai-TTS) - Multilingual TTS and voice conversion, maintained Idiap fork of Coqui.
+- [Kokoro](https://github.com/hexgrad/kokoro) - Small open-weight TTS model for low-latency voice assistants.
+- [Piper](https://github.com/rhasspy/piper) - Fast local neural TTS for edge and on-premise voice services.
+
+### Diarization and Codecs
+
+- [EnCodec](https://github.com/facebookresearch/encodec) - Neural audio codec for compressing speech for AI pipelines.
+- [Moshi](https://github.com/kyutai-labs/moshi) - Full-duplex speech model for real-time spoken dialogue.
+- [Opus](https://opus-codec.org/) - Open low-latency audio codec used across VoIP and WebRTC.
+- [pyannote.audio](https://github.com/pyannote/pyannote-audio) - Speaker diarization toolkit for who spoke when in calls.
+
+### Real-Time Voice Agents
+
+- [LiveKit](https://github.com/livekit/livekit) - WebRTC infrastructure for real-time voice and video agents.
+- [Pipecat](https://github.com/pipecat-ai/pipecat) - Framework for building real-time voice and multimodal agents.
 
 ## Decision Models
 
