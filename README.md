@@ -91,6 +91,7 @@ Contributions are welcome when a resource is specific to telecom, backed by a pr
 - [MM-Telco](https://arxiv.org/abs/2511.13131) - Multimodal benchmarks and models for telecom applications.
 - [NetConfEval](https://github.com/NetConfEval/NetConfEval) - Benchmark for LLM-driven network configuration (CoNEXT 2024).
 - [ORAN-Bench-13K](https://github.com/prnshv/ORAN-Bench-13K) - 13,952 multiple-choice questions from 116 O-RAN specifications.
+- [τ²-bench](https://github.com/sierra-research/tau2-bench) - Dual-control telecom support benchmark where agent and simulated user both use tools.
 - [TeleCom-Bench](https://arxiv.org/abs/2605.18025) - Measures how far LLMs are from industrial telecom applications.
 - [TeleLogs](https://huggingface.co/datasets/netop/TeleLogs) - Root-cause analysis and troubleshooting on 5G data (GSMA benchmark).
 - [TeleMath](https://huggingface.co/datasets/netop/TeleMath) - Quantitative telecom engineering reasoning (GSMA benchmark).
