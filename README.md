@@ -222,6 +222,7 @@ Telcos deploy on-premise: core, edge, RAN sites and sovereign clouds. Inference 
 ## Agents, RAG and MCP
 
 - [Batfish](https://github.com/batfish/batfish) - Network configuration analysis, useful to validate LLM-generated configs.
+- [Infrahub MCP Server](https://github.com/opsmill/infrahub-mcp) - MCP server for Infrahub network data, with branch-isolated writes and human approval.
 - [Juniper Junos MCP Server](https://github.com/Juniper/junos-mcp-server) - Vendor MCP server for Junos devices.
 - [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server) - MCP server exposing NetBox inventory and IP data to agents.
 - [telco-network-configuration](https://github.com/bubbleran/telco-network-configuration) - Agentic workflow recommending RAN cell-site parameters.
